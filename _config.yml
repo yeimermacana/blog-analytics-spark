@@ -1,0 +1,43 @@
+title: Análisis de Big Data con Spark
+email: tu-email@ejemplo.com
+description: >-
+  Blog académico sobre analítica avanzada, procesamiento de datos en tiempo real
+  con Apache Spark. Proyecto del tercer corte de BAABD.
+baseurl: ""
+url: "https://TU-USUARIO.github.io"
+
+# Theme settings
+remote_theme: pages-themes/cayman@v0.2.0
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-remote-theme
+
+# Build settings
+markdown: kramdown
+highlighter: rouge
+
+kramdown:
+  input: GFM
+  syntax_highlighter: rouge
+
+# Collections
+collections:
+  posts:
+    output: true
+    permalink: /:year/:month/:day/:title/
+
+# Defaults
+defaults:
+  - scope:
+      path: ""
+      type: "posts"
+    values:
+      layout: "default"
+
+# Exclude
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor
